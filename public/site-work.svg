@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Finished construction exterior work">
+  <defs>
+    <linearGradient id="wall" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f1e7d4"/>
+      <stop offset="1" stop-color="#c8b89c"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" x2="1">
+      <stop offset="0" stop-color="#27231d"/>
+      <stop offset="1" stop-color="#4d4437"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="#807766"/>
+  <path d="M0 610h1200v290H0z" fill="url(#ground)"/>
+  <path d="M130 260h820v390H130z" fill="url(#wall)"/>
+  <path d="M90 250h900l-58-82H156z" fill="#302b24"/>
+  <path d="M170 310h190v130H170zm250 0h190v130H420zm250 0h190v130H670z" fill="#222831"/>
+  <path d="M188 328h154v94H188zm250 0h154v94H438zm250 0h154v94H688z" fill="#6c8492" opacity="0.72"/>
+  <path d="M500 486h150v164H500z" fill="#3a2d22"/>
+  <path d="M130 650h820" stroke="#d9a441" stroke-width="14"/>
+  <path d="M0 718h1200" stroke="#d9a441" stroke-width="7" stroke-dasharray="38 30" opacity="0.7"/>
+  <path d="M900 548h142l72 102H828z" fill="#d9a441"/>
+  <circle cx="890" cy="678" r="46" fill="#111"/>
+  <circle cx="1080" cy="678" r="46" fill="#111"/>
+  <path d="M930 506h100l-40-72h-84z" fill="#f0bf54"/>
+  <rect x="742" y="588" width="128" height="62" fill="#bd7b21"/>
+</svg>
